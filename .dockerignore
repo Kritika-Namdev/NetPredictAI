@@ -1,0 +1,14 @@
+.git
+.venv
+.runtime_deps
+**/node_modules
+**/dist
+__pycache__
+**/__pycache__
+.pytest_cache
+*.py[cod]
+backend/.env
+netpredict.db
+data/raw
+data/processed/features_multitarget.parquet
+reports/plots

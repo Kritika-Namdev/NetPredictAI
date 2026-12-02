@@ -1,0 +1,25 @@
+# Python
+.venv/
+.runtime_deps/
+__pycache__/
+**/__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Local configuration and databases
+.env
+backend/.env
+netpredict.db
+*.db-shm
+*.db-wal
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
