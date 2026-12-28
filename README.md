@@ -98,3 +98,7 @@ The `.gitignore` excludes virtual environments, frontend dependencies, local env
 - `models/` — current-state detector plus experimental row-offset models
 - `data/` — source and processed telemetry used by replay/training
 - `reports/` — dataset, evaluation, experiment tables, and plots
+
+## Contributors
+
+- [Kanishka](https://github.com/kanishka-1505)
